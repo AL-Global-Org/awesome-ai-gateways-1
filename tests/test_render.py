@@ -32,6 +32,12 @@ def test_hosted_item_names_operator() -> None:
     )
 
 
+def test_operator_ending_in_a_period_is_not_doubled() -> None:
+    line = item({**HOSTED_E, "operator": "Example Labs, Inc."}, {})
+    assert line.endswith("operated by Example Labs, Inc.")
+    assert not line.endswith("..")
+
+
 def test_open_item_shows_license_and_health_flags() -> None:
     health = {"entries": {"open-gateway": {"state": "stale", "license": "MIT"}}}
     assert item(OPEN_E, health).endswith("MIT, self-hostable, OpenAI-compatible, free, stale.")

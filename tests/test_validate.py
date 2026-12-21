@@ -167,3 +167,9 @@ def test_helpers() -> None:
 def test_main_missing_file(capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["entries/nope.toml"]) == 1
     assert "file not found" in capsys.readouterr().out
+
+
+def test_referral_after_hash_is_found() -> None:
+    assert referral_params("https://relay.example/#/register?aff=AbC1") == ["aff"]
+    assert referral_params("https://relay.example/#aff=AbC1") == ["aff"]
+    assert referral_params("https://relay.example/docs#ref") == []
