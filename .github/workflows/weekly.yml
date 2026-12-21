@@ -54,6 +54,15 @@ jobs:
           else
             gh issue create --title "Health" --body-file report.md
           fi
+      - name: Close the Health issue when all entries are healthy
+        if: steps.check.outputs.code == '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          number=$(gh issue list --state open --search "Health in:title author:app/github-actions" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "All entries are healthy again."
+          fi
       - name: Fail when rate limited
         if: steps.check.outputs.code == '3'
         run: exit 1
