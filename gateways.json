@@ -1,7 +1,30 @@
 {
   "checked": "2026-12-21",
-  "count": 15,
+  "count": 16,
   "gateways": [
+    {
+      "slug": "ai-panel",
+      "name": "AI Panel",
+      "url": "https://ai.dtok.io",
+      "repo": "https://github.com/ai-dashboad/ai-panel",
+      "kind": "self-hosted-gateway",
+      "openai_compatible": true,
+      "providers": [
+        "openai",
+        "anthropic"
+      ],
+      "open_source": true,
+      "license": null,
+      "self_hostable": true,
+      "pricing": "free",
+      "operator": null,
+      "terms_url": null,
+      "pricing_url": null,
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Self-hosted Go and React gateway that puts OpenAI and Anthropic APIs behind one relay with key-pool failover.",
+      "pick_when": "You want a self-hosted relay with upstream key failover and prepaid usage billing."
+    },
     {
       "slug": "apache-apisix",
       "name": "Apache APISIX",

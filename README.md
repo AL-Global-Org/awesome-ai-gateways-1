@@ -14,7 +14,7 @@ Gateways, routers and relays that put many model providers behind one API. Each 
 
 Reviewed within 48 hours. No referral links. One entry per PR.
 
-**15 entries.** Links last checked on 2026-12-21.
+**16 entries.** Links last checked on 2026-12-21.
 
 ## Contents
 
@@ -29,6 +29,7 @@ Reviewed within 48 hours. No referral links. One entry per PR.
 
 Gateways you run yourself: one API in front of many model providers, with keys, budgets, retries and logs.
 
+- [AI Panel](https://ai.dtok.io) - Self-hosted Go and React gateway that puts OpenAI and Anthropic APIs behind one relay with key-pool failover. Pick it when you want a self-hosted relay with upstream key failover and prepaid usage billing. open source, self-hostable, OpenAI-compatible, free.
 - [Apache APISIX](https://apisix.apache.org) - Cloud-native API gateway with AI proxy, load balancing and token rate limit plugins. Pick it when you want an Apache-governed gateway for both APIs and models. Apache-2.0, self-hostable, OpenAI-compatible, free.
 - [Bifrost](https://www.getmaxim.ai/bifrost) - Go gateway focused on low overhead, with failover, budgets and an MCP gateway. Pick it when your traffic is high and gateway latency matters. Apache-2.0, self-hostable, OpenAI-compatible, free.
 - [Higress](https://higress.ai) - Envoy-based API gateway with AI plugins for proxying, caching and token rate limits. Pick it when you already run Kubernetes ingress and want AI features in it. Apache-2.0, self-hostable, OpenAI-compatible, free.
