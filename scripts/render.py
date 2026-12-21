@@ -55,10 +55,8 @@ def _pick(entry: dict[str, Any]) -> str:
 
 
 def item(entry: dict[str, Any], health: dict[str, Any]) -> str:
-    return (
-        f"- [{entry['name']}]({entry['url']}) - {entry['blurb']} {_pick(entry)} "
-        f"{_tags(entry, health)}."
-    )
+    tags = _tags(entry, health).removesuffix(".")
+    return f"- [{entry['name']}]({entry['url']}) - {entry['blurb']} {_pick(entry)} {tags}."
 
 
 def _sorted(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
