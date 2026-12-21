@@ -1,0 +1,11 @@
+name = "vLLM Semantic Router"
+url = "https://vllm-sr.ai"
+repo = "https://github.com/vllm-project/semantic-router"
+kind = "router"
+openai_compatible = true
+providers = ["openai", "vllm"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Chooses a model per request from the prompt's meaning, in front of vLLM or other endpoints."
+pick_when = "You serve several models and want each request sent to the right one."

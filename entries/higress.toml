@@ -1,0 +1,11 @@
+name = "Higress"
+url = "https://higress.ai"
+repo = "https://github.com/higress-group/higress"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "qwen"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Envoy-based API gateway with AI plugins for proxying, caching and token rate limits."
+pick_when = "You already run Kubernetes ingress and want AI features in it."

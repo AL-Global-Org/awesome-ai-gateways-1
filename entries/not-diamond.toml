@@ -1,0 +1,13 @@
+name = "Not Diamond"
+url = "https://www.notdiamond.ai"
+kind = "router"
+openai_compatible = false
+providers = ["openai", "anthropic", "google", "mistral"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "Not Diamond, Inc."
+terms_url = "https://www.notdiamond.ai/terms"
+pricing_url = "https://www.notdiamond.ai/pricing"
+blurb = "Hosted model router that recommends the best model for each prompt."
+pick_when = "You want a learned router choosing between models you already pay for."

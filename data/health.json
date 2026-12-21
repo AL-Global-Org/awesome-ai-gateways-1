@@ -1,0 +1,75 @@
+{
+  "checked": "2026-12-21",
+  "entries": {
+    "apache-apisix": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T05:11:57Z",
+      "state": "ok"
+    },
+    "bifrost": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T10:00:00Z",
+      "state": "ok"
+    },
+    "cloudflare-ai-gateway": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "higress": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T09:31:52Z",
+      "state": "ok"
+    },
+    "kong-ai-gateway": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T15:04:06Z",
+      "state": "ok"
+    },
+    "litellm": {
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-21T09:47:19Z",
+      "state": "ok"
+    },
+    "new-api": {
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-21T09:07:12Z",
+      "state": "ok"
+    },
+    "not-diamond": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "one-api": {
+      "license": "MIT",
+      "pushed_at": "2026-01-09T03:26:43Z",
+      "state": "ok"
+    },
+    "openrouter": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "plano": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T04:49:16Z",
+      "state": "ok"
+    },
+    "portkey": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "portkey-gateway": {
+      "license": "MIT",
+      "pushed_at": "2026-11-20T03:19:48Z",
+      "state": "ok"
+    },
+    "vercel-ai-gateway": {
+      "operator_found": true,
+      "state": "ok"
+    },
+    "vllm-semantic-router": {
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T09:37:19Z",
+      "state": "ok"
+    }
+  }
+}

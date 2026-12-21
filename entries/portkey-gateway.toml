@@ -1,0 +1,11 @@
+name = "Portkey Gateway"
+url = "https://portkey.ai/features/ai-gateway"
+repo = "https://github.com/Portkey-AI/gateway"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "azure", "aws-bedrock", "mistral"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Lightweight gateway with retries, fallbacks, load balancing and guardrails across many providers."
+pick_when = "You want routing rules and fallbacks in a small self-hosted service."

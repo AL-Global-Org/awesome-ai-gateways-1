@@ -1,0 +1,13 @@
+name = "Cloudflare AI Gateway"
+url = "https://developers.cloudflare.com/ai-gateway/"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "workers-ai", "aws-bedrock"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "Cloudflare, Inc."
+terms_url = "https://www.cloudflare.com/terms/"
+pricing_url = "https://developers.cloudflare.com/ai-gateway/reference/pricing/"
+blurb = "Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys."
+pick_when = "You already use Cloudflare and want logs and caching without a server."

@@ -1,0 +1,43 @@
+name: PR
+
+on:
+  pull_request:
+    branches: [develop]
+
+permissions:
+  contents: read
+
+# One job. The entry check needs no network and no secrets; the code checks run only when the
+# PR changes scripts, tests, data or config.
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - id: changes
+        run: python scripts/pr_check.py --base "origin/${{ github.base_ref }}" --code-only "$GITHUB_OUTPUT"
+      - name: Check the changed files
+        run: python scripts/pr_check.py --base "origin/${{ github.base_ref }}"
+      - if: steps.changes.outputs.code == 'true'
+        uses: astral-sh/setup-uv@v5
+      - if: steps.changes.outputs.code == 'true'
+        run: uv sync --locked
+      - if: steps.changes.outputs.code == 'true'
+        run: uv run ruff check . && uv run ruff format --check .
+      - if: steps.changes.outputs.code == 'true'
+        run: uv run mypy
+      - if: steps.changes.outputs.code == 'true'
+        run: uv run pytest
+      - if: steps.changes.outputs.code == 'true'
+        run: uv run python scripts/validate.py
+      - if: steps.changes.outputs.code == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - if: steps.changes.outputs.code == 'true'
+        run: python scripts/render.py && npx awesome-lint@2.3.0

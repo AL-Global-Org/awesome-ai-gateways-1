@@ -1,0 +1,11 @@
+name = "New API"
+url = "https://www.newapi.ai"
+repo = "https://github.com/QuantumNous/new-api"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Self-hosted key and quota manager that serves OpenAI, Claude and Gemini style APIs."
+pick_when = "You share model access with many users and need per-user quotas."

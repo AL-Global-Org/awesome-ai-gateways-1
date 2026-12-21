@@ -1,0 +1,13 @@
+name = "Portkey"
+url = "https://portkey.ai"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "azure", "aws-bedrock", "mistral"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "Portkey, Inc."
+terms_url = "https://portkey.ai/terms"
+pricing_url = "https://portkey.ai/pricing"
+blurb = "Hosted version of the Portkey gateway with observability, prompt management and guardrails."
+pick_when = "You want the Portkey gateway plus logs and governance without hosting it."

@@ -1,0 +1,11 @@
+name = "Plano"
+url = "https://planoai.dev"
+repo = "https://github.com/katanemo/plano"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "mistral", "ollama"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "AI-native proxy and data plane for agent apps with model routing and guardrails."
+pick_when = "You want routing and guardrails as a proxy outside your app code."

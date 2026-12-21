@@ -1,0 +1,13 @@
+name = "OpenRouter"
+url = "https://openrouter.ai"
+kind = "router"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "mistral", "meta", "deepseek"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "OpenRouter, Inc."
+terms_url = "https://openrouter.ai/terms"
+pricing_url = "https://openrouter.ai/pricing"
+blurb = "Hosted API that routes to hundreds of models from many providers with one key and one bill."
+pick_when = "You want many models through one account without running anything."

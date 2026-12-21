@@ -1,0 +1,11 @@
+name = "LiteLLM"
+url = "https://docs.litellm.ai/docs/"
+repo = "https://github.com/BerriAI/litellm"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "azure", "aws-bedrock", "ollama"]
+open_source = true
+self_hostable = true
+pricing = "freemium"
+blurb = "Proxy server and SDK that put 100+ model providers behind one OpenAI-style API with keys and budgets."
+pick_when = "You want the widest provider coverage in a gateway you run."

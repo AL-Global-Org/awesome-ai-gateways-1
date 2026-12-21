@@ -1,0 +1,13 @@
+name = "Vercel AI Gateway"
+url = "https://vercel.com/ai-gateway"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "xai", "mistral"]
+open_source = false
+self_hostable = false
+pricing = "freemium"
+operator = "Vercel Inc."
+terms_url = "https://vercel.com/legal/terms"
+pricing_url = "https://vercel.com/docs/ai-gateway/pricing"
+blurb = "Hosted gateway with one key for many providers, budgets, fallbacks and usage tracking."
+pick_when = "You deploy on Vercel or use the AI SDK."

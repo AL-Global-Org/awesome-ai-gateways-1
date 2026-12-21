@@ -1,0 +1,75 @@
+name: Add gateway
+description: Suggest an AI gateway, LLM router or API relay (if you cannot open a PR)
+title: "Add: "
+labels: [add-gateway]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: The project's own site. No referral, invite or tracking parameters.
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository (required if open source)
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [self-hosted-gateway, hosted-gateway, router, relay]
+    validations:
+      required: true
+  - type: input
+    id: providers
+    attributes:
+      label: Providers (comma-separated, e.g. openai, anthropic)
+    validations:
+      required: true
+  - type: input
+    id: operator
+    attributes:
+      label: Operator (legal entity; required for hosted services)
+  - type: input
+    id: terms_url
+    attributes:
+      label: Terms page URL (required for hosted services)
+  - type: input
+    id: pricing_url
+    attributes:
+      label: Pricing page URL (required for hosted services)
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: input
+    id: pick_when
+    attributes:
+      label: When to pick it (starts with "You")
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options: [free, freemium, paid]
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: OpenAI-compatible (POST /chat/completions)
+        - label: Open source
+        - label: Self-hostable
+        - label: I maintain this project

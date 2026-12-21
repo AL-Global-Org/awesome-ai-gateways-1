@@ -1,0 +1,11 @@
+name = "Kong AI Gateway"
+url = "https://konghq.com/products/kong-ai-gateway"
+repo = "https://github.com/Kong/kong"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "azure", "aws-bedrock", "mistral"]
+open_source = true
+self_hostable = true
+pricing = "freemium"
+blurb = "AI plugins for the Kong API gateway: multi-provider proxy, prompt guards and token limits."
+pick_when = "Your company already uses Kong for its APIs."

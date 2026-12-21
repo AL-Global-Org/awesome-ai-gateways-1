@@ -1,0 +1,59 @@
+name: Weekly health
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+# contents: write keeps data/health.json between runs (broken_runs counts weeks in a row).
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check entries
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          python scripts/health.py --report report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Commit health data
+        if: steps.check.outputs.code != '3'
+        run: |
+          python scripts/render.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/health.json README.md gateways.json docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Update weekly health data"
+            git push origin HEAD:develop
+          fi
+      - name: Update the Health issue
+        if: steps.check.outputs.code == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          number=$(gh issue list --state open --search "Health in:title author:app/github-actions" --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file report.md
+          else
+            gh issue create --title "Health" --body-file report.md
+          fi
+      - name: Fail when rate limited
+        if: steps.check.outputs.code == '3'
+        run: exit 1

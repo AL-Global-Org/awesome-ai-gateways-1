@@ -1,0 +1,26 @@
+# Link shorteners and redirect or directory domains. Entries must link to the project itself.
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+tooljunction.io
+futurepedia.io
+theresanaiforthat.com
+producthunt.com
+toolify.ai
+aitools.fyi
+aitoolsdirectory.com
+topai.tools
+aiagentslist.com
+aiagentstore.ai
+linktr.ee
+t.me
+discord.gg
+aff.link

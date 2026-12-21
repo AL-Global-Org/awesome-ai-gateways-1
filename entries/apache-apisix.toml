@@ -1,0 +1,11 @@
+name = "Apache APISIX"
+url = "https://apisix.apache.org"
+repo = "https://github.com/apache/apisix"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "deepseek", "azure"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Cloud-native API gateway with AI proxy, load balancing and token rate limit plugins."
+pick_when = "You want an Apache-governed gateway for both APIs and models."

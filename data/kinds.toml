@@ -1,0 +1,24 @@
+# Kind ids in README order. "hosted" kinds need operator, terms_url and pricing_url.
+[[kind]]
+id = "self-hosted-gateway"
+title = "Self-Hosted Gateways"
+intro = "Gateways you run yourself: one API in front of many model providers, with keys, budgets, retries and logs."
+hosted = false
+
+[[kind]]
+id = "hosted-gateway"
+title = "Hosted Gateways"
+intro = "Gateways run as a service by a named company. You keep your own provider keys or buy through them."
+hosted = true
+
+[[kind]]
+id = "router"
+title = "Routers"
+intro = "Pick the model for each request by cost, quality or rules. Hosted routers must name their operator."
+hosted = false
+
+[[kind]]
+id = "relay"
+title = "API Relays"
+intro = "Resell access to several providers' models behind one key and one bill. Every relay names its operator, terms and pricing."
+hosted = true

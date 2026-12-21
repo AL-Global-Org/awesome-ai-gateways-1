@@ -1,0 +1,11 @@
+name = "Bifrost"
+url = "https://www.getmaxim.ai/bifrost"
+repo = "https://github.com/maximhq/bifrost"
+kind = "self-hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "azure", "aws-bedrock", "mistral"]
+open_source = true
+self_hostable = true
+pricing = "free"
+blurb = "Go gateway focused on low overhead, with failover, budgets and an MCP gateway."
+pick_when = "Your traffic is high and gateway latency matters."
