@@ -46,6 +46,7 @@ def test_operator_found_on_terms_page_ignoring_punctuation_and_markup() -> None:
     assert operator_on_page("Example Labs Ltd", TERMS)
     assert operator_on_page("OpenRouter, Inc.", "OpenRouter Inc (the Company)")
     assert not operator_on_page("Other Corp", TERMS)
+    assert not operator_on_page("Nova Inc", "Terms of Renova Incorporated")
 
 
 def test_hosted_entry_checks_three_pages_and_operator() -> None:

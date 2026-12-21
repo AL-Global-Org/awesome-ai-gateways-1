@@ -83,7 +83,8 @@ def _plain(value: str) -> str:
 
 
 def operator_on_page(operator: str, page: str) -> bool:
-    return _plain(operator) in _plain(page)
+    """Whole words only: "Nova Inc" is not on a page that says "Renova Incorporated"."""
+    return re.search(rf"(?<!\w){re.escape(_plain(operator))}(?!\w)", _plain(page)) is not None
 
 
 def check_github(repo: str, fetch: Fetch, today: date) -> dict[str, Any]:
