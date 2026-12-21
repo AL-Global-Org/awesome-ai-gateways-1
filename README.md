@@ -43,16 +43,16 @@ Gateways you run yourself: one API in front of many model providers, with keys, 
 
 Gateways run as a service by a named company. You keep your own provider keys or buy through them.
 
-- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys. Pick it when you already use Cloudflare and want logs and caching without a server. closed source, OpenAI-compatible, freemium, operated by Cloudflare, Inc..
-- [Portkey](https://portkey.ai) - Hosted version of the Portkey gateway with observability, prompt management and guardrails. Pick it when you want the Portkey gateway plus logs and governance without hosting it. closed source, OpenAI-compatible, freemium, operated by Portkey, Inc..
-- [Vercel AI Gateway](https://vercel.com/ai-gateway) - Hosted gateway with one key for many providers, budgets, fallbacks and usage tracking. Pick it when you deploy on Vercel or use the AI SDK. closed source, OpenAI-compatible, freemium, operated by Vercel Inc..
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway with caching, rate limits, logs and fallbacks in front of your provider keys. Pick it when you already use Cloudflare and want logs and caching without a server. closed source, OpenAI-compatible, freemium, operated by Cloudflare, Inc.
+- [Portkey](https://portkey.ai) - Hosted version of the Portkey gateway with observability, prompt management and guardrails. Pick it when you want the Portkey gateway plus logs and governance without hosting it. closed source, OpenAI-compatible, freemium, operated by Portkey, Inc.
+- [Vercel AI Gateway](https://vercel.com/ai-gateway) - Hosted gateway with one key for many providers, budgets, fallbacks and usage tracking. Pick it when you deploy on Vercel or use the AI SDK. closed source, OpenAI-compatible, freemium, operated by Vercel Inc.
 
 ## Routers
 
 Pick the model for each request by cost, quality or rules. Hosted routers must name their operator.
 
-- [Not Diamond](https://www.notdiamond.ai) - Hosted model router that recommends the best model for each prompt. Pick it when you want a learned router choosing between models you already pay for. closed source, freemium, operated by Not Diamond, Inc..
-- [OpenRouter](https://openrouter.ai) - Hosted API that routes to hundreds of models from many providers with one key and one bill. Pick it when you want many models through one account without running anything. closed source, OpenAI-compatible, freemium, operated by OpenRouter, Inc..
+- [Not Diamond](https://www.notdiamond.ai) - Hosted model router that recommends the best model for each prompt. Pick it when you want a learned router choosing between models you already pay for. closed source, freemium, operated by Not Diamond, Inc.
+- [OpenRouter](https://openrouter.ai) - Hosted API that routes to hundreds of models from many providers with one key and one bill. Pick it when you want many models through one account without running anything. closed source, OpenAI-compatible, freemium, operated by OpenRouter, Inc.
 - [vLLM Semantic Router](https://vllm-sr.ai) - Chooses a model per request from the prompt's meaning, in front of vLLM or other endpoints. Pick it when you serve several models and want each request sent to the right one. Apache-2.0, self-hostable, OpenAI-compatible, free.
 
 ## For AI Agents
