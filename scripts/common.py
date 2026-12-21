@@ -62,7 +62,11 @@ def host_of(url: str) -> str:
 
 
 def referral_params(url: str) -> list[str]:
-    keys = [key.lower() for key, _ in parse_qsl(urlparse(url).query, keep_blank_values=True)]
+    """Referral and tracking keys in the query, or after the # as in /#/register?aff=x."""
+    parsed = urlparse(url)
+    pairs = parse_qsl(parsed.query, keep_blank_values=True)
+    pairs += parse_qsl(parsed.fragment.rpartition("?")[2])
+    keys = [key.lower() for key, _ in pairs]
     return [k for k in keys if k.startswith("utm_") or k in REFERRAL_PARAMS]
 
 
