@@ -1,7 +1,7 @@
 [project]
 name = "awesome-ai-gateways"
 version = "0.1.0"
-description = "A curated, CI-checked list of AI gateways, LLM routers and API relays, each with a named operator, license and weekly health check."
+description = "A curated, CI-checked list of AI gateways, LLM routers, LLM proxies and API relays, including OpenRouter, LiteLLM and Portkey. Each entry shows its operator or open-source repo, license and OpenAI compatibility, with weekly health checks."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
