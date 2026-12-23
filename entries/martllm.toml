@@ -1,0 +1,14 @@
+name = "MartLLM"
+url = "https://martllm.com"
+repo = "https://github.com/AL-Global-Org/martllm"
+kind = "hosted-gateway"
+openai_compatible = true
+providers = ["openai", "anthropic", "google", "deepseek", "kling", "elevenlabs"]
+open_source = false
+self_hostable = false
+pricing = "paid"
+operator = "MartLLM, Inc."
+terms_url = "https://martllm.com/terms"
+pricing_url = "https://martllm.com/pricing"
+blurb = "Open model market for chat, image, video and speech that quotes the hard maximum cost of a request."
+pick_when = "You need media generation inside a known per-request cost ceiling."
